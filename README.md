@@ -2,7 +2,7 @@
 
 ¿Qué panel solar conviene más para una vivienda en Montería, según su clima y su consumo?
 
-**Autor:** Alvaro Jesús Negrette Buelvas · Ingeniería Electrónica, UPB Montería
+**Autor:** Alvaro Jesús Negrette Buelvas · Ingeniería Electrónica
 
 ## Contenido
 
