@@ -1,6 +1,6 @@
-# Consumo y dimensionamiento
+# Dimensionamiento y planos
 
-Consumo de la vivienda, paneles e inversor.
+Consumo, paneles, inversor, unifilar, protecciones y normativa RETIE y CREG 174.
 
 ## Objetivo
 

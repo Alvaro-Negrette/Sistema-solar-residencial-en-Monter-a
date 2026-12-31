@@ -1,6 +1,6 @@
-# Normativa
+# Clima y selección de paneles
 
-Lista de verificación RETIE y CREG 174.
+Radiación, temperatura, humedad y comparación de fichas técnicas.
 
 ## Objetivo
 
